@@ -1,0 +1,43 @@
+.hourly-forecast-list {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(82px, 1fr));
+  gap: 9px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.hourly-forecast-item {
+  display: grid;
+  justify-items: center;
+  gap: 13px;
+  min-width: 82px;
+  padding: 17px 9px;
+  border: 1px solid transparent;
+  border-radius: 17px;
+}
+
+.hourly-forecast-item-current {
+  background: rgba(125, 211, 252, 0.09);
+  border-color: rgba(125, 211, 252, 0.18);
+}
+
+.hourly-forecast-item p,
+.hourly-forecast-item span {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.75rem;
+}
+
+.hourly-forecast-item strong {
+  font-family: 'Manrope', sans-serif;
+}
+
+.hourly-forecast-item span {
+  color: #8fd8fb;
+  font-size: 0.7rem;
+}
+
+.hourly-forecast-icon {
+  height: 25px;
+  color: #fde68a;
+}

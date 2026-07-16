@@ -1,0 +1,61 @@
+.weekly-forecast-list {
+  display: grid;
+}
+
+.weekly-forecast-item {
+  display: grid;
+  grid-template-columns: minmax(100px, 1fr) minmax(150px, 1.3fr) 75px 85px;
+  align-items: center;
+  gap: 12px;
+  min-height: 58px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.weekly-forecast-day,
+.weekly-forecast-temperature {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.weekly-forecast-day span,
+.weekly-forecast-condition span,
+.weekly-forecast-temperature span {
+  color: var(--color-muted);
+  font-size: 0.76rem;
+}
+
+.weekly-forecast-condition {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.weekly-forecast-condition svg {
+  width: 21px;
+  color: #fde68a;
+}
+
+.weekly-forecast-rain {
+  color: #8fd8fb;
+  font-size: 0.75rem;
+}
+
+.weekly-forecast-temperature {
+  justify-content: flex-end;
+}
+
+@media (max-width: 650px) {
+  .weekly-forecast-item {
+    grid-template-columns: 1fr auto auto;
+    padding: 12px 0;
+  }
+
+  .weekly-forecast-condition span {
+    display: none;
+  }
+
+  .weekly-forecast-rain {
+    display: none;
+  }
+}

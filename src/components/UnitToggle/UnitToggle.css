@@ -1,0 +1,23 @@
+.unit-toggle {
+  display: inline-flex;
+  padding: 4px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+}
+
+.unit-toggle-button {
+  width: 40px;
+  height: 36px;
+  color: var(--color-muted);
+  font-weight: 700;
+  background: transparent;
+  border: 0;
+  border-radius: 9px;
+}
+
+.unit-toggle-button-active {
+  color: #082033;
+  background: #f0f9ff;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
