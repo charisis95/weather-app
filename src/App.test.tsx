@@ -1,8 +1,9 @@
 import { render, screen } from '@testing-library/react';
-import App from './App';
+import { expect, test, vi } from 'vitest';
+import { App } from './App';
 
-const mockFetch = jest.fn();
-global.fetch = mockFetch;
+const mockFetch = vi.fn();
+globalThis.fetch = mockFetch;
 
 test('renders the weather application shell', () => {
   mockFetch.mockImplementation(() => new Promise(() => undefined));

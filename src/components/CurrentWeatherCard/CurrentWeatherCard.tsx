@@ -14,7 +14,7 @@ import {
   getWeatherCondition,
 } from "../../utils/weather";
 import "./CurrentWeatherCard.css";
-import { CurrentWeatherCardProps } from "./CurrentWeatherCard.types";
+import type { CurrentWeatherCardProps } from './CurrentWeatherCard.types';
 
 export function CurrentWeatherCard({
   current,

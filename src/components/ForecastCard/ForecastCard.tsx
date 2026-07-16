@@ -1,5 +1,5 @@
 import "./ForecastCard.css";
-import { ForecastCardProps } from "./ForecastCard.types";
+import type { ForecastCardProps } from './ForecastCard.types';
 
 export function ForecastCard({
   children,

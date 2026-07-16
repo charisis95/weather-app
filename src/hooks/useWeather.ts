@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { fetchWeather } from '../services/weatherApi';
-import { WeatherData } from '../types/weather';
-import { UseWeatherResult } from './useWeather.types';
+import type { WeatherData } from '../types/weather';
+import type { UseWeatherResult } from './useWeather.types';
 
 export const useWeather = (initialLocation: string): UseWeatherResult => {
   const [weather, setWeather] = useState<WeatherData | null>(null);
@@ -28,9 +28,24 @@ export const useWeather = (initialLocation: string): UseWeatherResult => {
   }, []);
 
   useEffect(() => {
-    void searchWeather(initialLocation);
-    return () => abortControllerRef.current?.abort();
-  }, [initialLocation, searchWeather]);
+    const abortController = new AbortController();
+    abortControllerRef.current = abortController;
+
+    fetchWeather(initialLocation, abortController.signal)
+      .then(setWeather)
+      .catch((requestError: unknown) => {
+        if (requestError instanceof DOMException && requestError.name === 'AbortError') return;
+        setError(requestError instanceof Error ? requestError.message : 'Something went wrong.');
+      })
+      .finally(() => {
+        if (abortControllerRef.current === abortController) setIsLoading(false);
+      });
+
+    return () => {
+      abortController.abort();
+      if (abortControllerRef.current === abortController) abortControllerRef.current = null;
+    };
+  }, [initialLocation]);
 
   return { weather, isLoading, error, searchWeather };
 };

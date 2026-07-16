@@ -3,7 +3,7 @@ import { faDroplet } from '@fortawesome/free-solid-svg-icons';
 import { ForecastCard } from '../ForecastCard/ForecastCard';
 import { convertTemperature, formatWeekday, getTemperatureSymbol, getWeatherCondition } from '../../utils/weather';
 import './WeeklyForecast.css';
-import { WeeklyForecastProps } from './WeeklyForecast.types';
+import type { WeeklyForecastProps } from './WeeklyForecast.types';
 
 export function WeeklyForecast({ items, temperatureUnit }: WeeklyForecastProps) {
   const temperatureSymbol = getTemperatureSymbol(temperatureUnit);

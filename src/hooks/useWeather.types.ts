@@ -1,4 +1,4 @@
-import { WeatherData } from '../types/weather';
+import type { WeatherData } from '../types/weather';
 
 export interface UseWeatherResult {
   weather: WeatherData | null;

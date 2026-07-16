@@ -7,7 +7,7 @@ import { SearchBar } from '../../components/SearchBar/SearchBar';
 import { UnitToggle } from '../../components/UnitToggle/UnitToggle';
 import { WeeklyForecast } from '../../components/WeeklyForecast/WeeklyForecast';
 import { useWeather } from '../../hooks/useWeather';
-import { TemperatureUnit } from '../../types/weather';
+import type { TemperatureUnit } from '../../types/weather';
 import './WeatherScreen.css';
 
 export function WeatherScreen() {

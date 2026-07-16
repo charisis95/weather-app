@@ -1,6 +1,6 @@
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import './WeatherMetric.css';
-import { WeatherMetricProps } from './WeatherMetric.types';
+import type { WeatherMetricProps } from './WeatherMetric.types';
 
 export function WeatherMetric({ icon, label, value, accentClassName = '' }: WeatherMetricProps) {
   return (

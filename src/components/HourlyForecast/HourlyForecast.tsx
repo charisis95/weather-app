@@ -3,7 +3,7 @@ import { faDroplet } from '@fortawesome/free-solid-svg-icons';
 import { ForecastCard } from '../ForecastCard/ForecastCard';
 import { convertTemperature, formatHour, getTemperatureSymbol, getWeatherCondition } from '../../utils/weather';
 import './HourlyForecast.css';
-import { HourlyForecastProps } from './HourlyForecast.types';
+import type { HourlyForecastProps } from './HourlyForecast.types';
 
 export function HourlyForecast({ items, temperatureUnit }: HourlyForecastProps) {
   const temperatureSymbol = getTemperatureSymbol(temperatureUnit);

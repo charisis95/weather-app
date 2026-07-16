@@ -16,10 +16,11 @@ Skyline is a responsive React weather dashboard with current conditions, an hour
 
 - React 19
 - TypeScript
-- Create React App
+- Vite 8
+- ESLint 10 with TypeScript and React Hooks rules
 - Font Awesome
 - Open-Meteo Forecast and Geocoding APIs
-- React Testing Library
+- Vitest and React Testing Library
 
 ## Installation
 
@@ -28,16 +29,18 @@ npm install
 npm run dev
 ```
 
-The development server runs at `http://localhost:3000`.
+The Vite development server runs at `http://localhost:5173` by default.
 
-No environment variables or API keys are required. Weather and location data are fetched from the public Open-Meteo APIs.
+Node.js 20.19 or newer is required. No environment variables or API keys are required. Weather and location data are fetched from the public Open-Meteo APIs.
 
 ## Commands
 
 ```bash
 npm run dev
-npm test -- --watchAll=false
+npm run lint
+npm test
 npm run build
+npm run preview
 ```
 
 ## Folder structure
@@ -50,6 +53,7 @@ src/
   services/      Open-Meteo API integration
   types/         Shared weather data models
   utils/         Weather display and formatting helpers
+  main.tsx       Vite application entry point
 ```
 
 ## User roles

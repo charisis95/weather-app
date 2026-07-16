@@ -1,4 +1,4 @@
-import { HourlyForecast as HourlyForecastItem, TemperatureUnit } from '../../types/weather';
+import type { HourlyForecast as HourlyForecastItem, TemperatureUnit } from '../../types/weather';
 
 export interface HourlyForecastProps {
   items: HourlyForecastItem[];

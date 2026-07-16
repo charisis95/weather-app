@@ -1,5 +1,5 @@
-import { WeatherData, WeatherLocation } from '../types/weather';
-import { ForecastResponse, GeocodingResponse } from './weatherApi.types';
+import type { WeatherData, WeatherLocation } from '../types/weather';
+import type { ForecastResponse, GeocodingResponse } from './weatherApi.types';
 
 const GEOCODING_API_URL = 'https://geocoding-api.open-meteo.com/v1/search';
 const FORECAST_API_URL = 'https://api.open-meteo.com/v1/forecast';

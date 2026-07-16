@@ -1,4 +1,4 @@
-import { DailyForecast, TemperatureUnit } from '../../types/weather';
+import type { DailyForecast, TemperatureUnit } from '../../types/weather';
 
 export interface WeeklyForecastProps {
   items: DailyForecast[];

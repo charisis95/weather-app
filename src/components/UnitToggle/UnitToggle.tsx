@@ -1,6 +1,6 @@
 import './UnitToggle.css';
-import { TemperatureUnit } from '../../types/weather';
-import { UnitToggleProps } from './UnitToggle.types';
+import type { TemperatureUnit } from '../../types/weather';
+import type { UnitToggleProps } from './UnitToggle.types';
 
 const units: { label: string; value: TemperatureUnit }[] = [
   { label: '°C', value: 'celsius' },

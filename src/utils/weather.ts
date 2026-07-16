@@ -8,8 +8,8 @@ import {
   faSnowflake,
   faSun,
 } from '@fortawesome/free-solid-svg-icons';
-import { IconDefinition } from '@fortawesome/fontawesome-svg-core';
-import { TemperatureUnit } from '../types/weather';
+import type { IconDefinition } from '@fortawesome/fontawesome-svg-core';
+import type { TemperatureUnit } from '../types/weather';
 
 export interface WeatherCondition {
   label: string;

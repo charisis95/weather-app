@@ -1,4 +1,4 @@
-import { TemperatureUnit } from '../../types/weather';
+import type { TemperatureUnit } from '../../types/weather';
 
 export interface UnitToggleProps {
   selectedUnit: TemperatureUnit;
