@@ -2,6 +2,10 @@
 
 Skyline is a responsive React weather dashboard with current conditions, an hourly outlook, and a seven-day forecast for cities around the world.
 
+## Live Demo
+
+[View the live application](https://weather-app-brown-ten-35.vercel.app/)
+
 ## Main features
 
 - City search with validation and clear error feedback
